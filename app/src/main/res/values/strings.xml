@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Add Contact Dialog</string>
+    <string name="add_new_contact">Add new contact</string>
+    <string name="enter_name">Enter name</string>
+    <string name="enter_phone_number">Enter phone number</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="details">Details</string>
+</resources>
